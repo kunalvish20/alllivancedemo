@@ -1,0 +1,780 @@
+{
+  "version": 2,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.livance.co.in"
+        }
+      ],
+      "destination": "https://livance.co.in/:path*",
+      "statusCode": 301
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "/api/index.js?__route=:path*"
+    },
+    {
+      "source": "/demos",
+      "destination": "/demo-pages/index.html"
+    },
+    {
+      "source": "/demo-1",
+      "destination": "/demo-pages/demo-1.html"
+    },
+    {
+      "source": "/demo-1/virtual-office/company-registration",
+      "destination": "/demo-pages/demo-1--virtual-office--company-registration.html"
+    },
+    {
+      "source": "/demo-1/locations/nh-8",
+      "destination": "/demo-pages/demo-1--locations--nh-8.html"
+    },
+    {
+      "source": "/demo-1/locations/ghitorni",
+      "destination": "/demo-pages/demo-1--locations--ghitorni.html"
+    },
+    {
+      "source": "/demo-1/dedicated-seats",
+      "destination": "/demo-pages/demo-1--dedicated-seats.html"
+    },
+    {
+      "source": "/demo-1/virtual-office",
+      "destination": "/demo-pages/demo-1--virtual-office.html"
+    },
+    {
+      "source": "/demo-1/virtual-office/gst-registration",
+      "destination": "/demo-pages/demo-1--virtual-office--gst-registration.html"
+    },
+    {
+      "source": "/demo-1/contact",
+      "destination": "/demo-pages/demo-1--contact.html"
+    },
+    {
+      "source": "/demo-1/workspaces",
+      "destination": "/demo-pages/demo-1--workspaces.html"
+    },
+    {
+      "source": "/demo-1/locations",
+      "destination": "/demo-pages/demo-1--locations.html"
+    },
+    {
+      "source": "/demo-1/meeting-rooms",
+      "destination": "/demo-pages/demo-1--meeting-rooms.html"
+    },
+    {
+      "source": "/demo-1/day-pass",
+      "destination": "/demo-pages/demo-1--day-pass.html"
+    },
+    {
+      "source": "/demo-1/gallery",
+      "destination": "/demo-pages/demo-1--gallery.html"
+    },
+    {
+      "source": "/demo-1/privacy-policy",
+      "destination": "/demo-pages/demo-1--privacy-policy.html"
+    },
+    {
+      "source": "/demo-1/terms",
+      "destination": "/demo-pages/demo-1--terms.html"
+    },
+    {
+      "source": "/demo-1/refund-policy",
+      "destination": "/demo-pages/demo-1--refund-policy.html"
+    },
+    {
+      "source": "/demo-1/private-cabins",
+      "destination": "/demo-pages/demo-1--private-cabins.html"
+    },
+    {
+      "source": "/demo-1/virtual-office/gurgaon",
+      "destination": "/demo-pages/demo-1--virtual-office--gurgaon.html"
+    },
+    {
+      "source": "/demo-1/virtual-office/delhi",
+      "destination": "/demo-pages/demo-1--virtual-office--delhi.html"
+    },
+    {
+      "source": "/demo-1/virtual-office/business-address",
+      "destination": "/demo-pages/demo-1--virtual-office--business-address.html"
+    },
+    {
+      "source": "/demo-1/hot-desks",
+      "destination": "/demo-pages/demo-1--hot-desks.html"
+    },
+    {
+      "source": "/demo-1/managed-office",
+      "destination": "/demo-pages/demo-1--managed-office.html"
+    },
+    {
+      "source": "/demo-1/about",
+      "destination": "/demo-pages/demo-1--about.html"
+    },
+    {
+      "source": "/demo-1/testimonials",
+      "destination": "/demo-pages/demo-1--testimonials.html"
+    },
+    {
+      "source": "/demo-2",
+      "destination": "/demo-pages/demo-2.html"
+    },
+    {
+      "source": "/demo-2/virtual-office/company-registration",
+      "destination": "/demo-pages/demo-2--virtual-office--company-registration.html"
+    },
+    {
+      "source": "/demo-2/locations/nh-8",
+      "destination": "/demo-pages/demo-2--locations--nh-8.html"
+    },
+    {
+      "source": "/demo-2/locations/ghitorni",
+      "destination": "/demo-pages/demo-2--locations--ghitorni.html"
+    },
+    {
+      "source": "/demo-2/dedicated-seats",
+      "destination": "/demo-pages/demo-2--dedicated-seats.html"
+    },
+    {
+      "source": "/demo-2/virtual-office",
+      "destination": "/demo-pages/demo-2--virtual-office.html"
+    },
+    {
+      "source": "/demo-2/virtual-office/gst-registration",
+      "destination": "/demo-pages/demo-2--virtual-office--gst-registration.html"
+    },
+    {
+      "source": "/demo-2/contact",
+      "destination": "/demo-pages/demo-2--contact.html"
+    },
+    {
+      "source": "/demo-2/workspaces",
+      "destination": "/demo-pages/demo-2--workspaces.html"
+    },
+    {
+      "source": "/demo-2/locations",
+      "destination": "/demo-pages/demo-2--locations.html"
+    },
+    {
+      "source": "/demo-2/meeting-rooms",
+      "destination": "/demo-pages/demo-2--meeting-rooms.html"
+    },
+    {
+      "source": "/demo-2/day-pass",
+      "destination": "/demo-pages/demo-2--day-pass.html"
+    },
+    {
+      "source": "/demo-2/gallery",
+      "destination": "/demo-pages/demo-2--gallery.html"
+    },
+    {
+      "source": "/demo-2/privacy-policy",
+      "destination": "/demo-pages/demo-2--privacy-policy.html"
+    },
+    {
+      "source": "/demo-2/terms",
+      "destination": "/demo-pages/demo-2--terms.html"
+    },
+    {
+      "source": "/demo-2/refund-policy",
+      "destination": "/demo-pages/demo-2--refund-policy.html"
+    },
+    {
+      "source": "/demo-2/private-cabins",
+      "destination": "/demo-pages/demo-2--private-cabins.html"
+    },
+    {
+      "source": "/demo-2/virtual-office/gurgaon",
+      "destination": "/demo-pages/demo-2--virtual-office--gurgaon.html"
+    },
+    {
+      "source": "/demo-2/virtual-office/delhi",
+      "destination": "/demo-pages/demo-2--virtual-office--delhi.html"
+    },
+    {
+      "source": "/demo-2/virtual-office/business-address",
+      "destination": "/demo-pages/demo-2--virtual-office--business-address.html"
+    },
+    {
+      "source": "/demo-2/hot-desks",
+      "destination": "/demo-pages/demo-2--hot-desks.html"
+    },
+    {
+      "source": "/demo-2/managed-office",
+      "destination": "/demo-pages/demo-2--managed-office.html"
+    },
+    {
+      "source": "/demo-2/about",
+      "destination": "/demo-pages/demo-2--about.html"
+    },
+    {
+      "source": "/demo-2/testimonials",
+      "destination": "/demo-pages/demo-2--testimonials.html"
+    },
+    {
+      "source": "/demo-3",
+      "destination": "/demo-pages/demo-3.html"
+    },
+    {
+      "source": "/demo-3/virtual-office/company-registration",
+      "destination": "/demo-pages/demo-3--virtual-office--company-registration.html"
+    },
+    {
+      "source": "/demo-3/locations/nh-8",
+      "destination": "/demo-pages/demo-3--locations--nh-8.html"
+    },
+    {
+      "source": "/demo-3/locations/ghitorni",
+      "destination": "/demo-pages/demo-3--locations--ghitorni.html"
+    },
+    {
+      "source": "/demo-3/dedicated-seats",
+      "destination": "/demo-pages/demo-3--dedicated-seats.html"
+    },
+    {
+      "source": "/demo-3/virtual-office",
+      "destination": "/demo-pages/demo-3--virtual-office.html"
+    },
+    {
+      "source": "/demo-3/virtual-office/gst-registration",
+      "destination": "/demo-pages/demo-3--virtual-office--gst-registration.html"
+    },
+    {
+      "source": "/demo-3/contact",
+      "destination": "/demo-pages/demo-3--contact.html"
+    },
+    {
+      "source": "/demo-3/workspaces",
+      "destination": "/demo-pages/demo-3--workspaces.html"
+    },
+    {
+      "source": "/demo-3/locations",
+      "destination": "/demo-pages/demo-3--locations.html"
+    },
+    {
+      "source": "/demo-3/meeting-rooms",
+      "destination": "/demo-pages/demo-3--meeting-rooms.html"
+    },
+    {
+      "source": "/demo-3/day-pass",
+      "destination": "/demo-pages/demo-3--day-pass.html"
+    },
+    {
+      "source": "/demo-3/gallery",
+      "destination": "/demo-pages/demo-3--gallery.html"
+    },
+    {
+      "source": "/demo-3/privacy-policy",
+      "destination": "/demo-pages/demo-3--privacy-policy.html"
+    },
+    {
+      "source": "/demo-3/terms",
+      "destination": "/demo-pages/demo-3--terms.html"
+    },
+    {
+      "source": "/demo-3/refund-policy",
+      "destination": "/demo-pages/demo-3--refund-policy.html"
+    },
+    {
+      "source": "/demo-3/private-cabins",
+      "destination": "/demo-pages/demo-3--private-cabins.html"
+    },
+    {
+      "source": "/demo-3/virtual-office/gurgaon",
+      "destination": "/demo-pages/demo-3--virtual-office--gurgaon.html"
+    },
+    {
+      "source": "/demo-3/virtual-office/delhi",
+      "destination": "/demo-pages/demo-3--virtual-office--delhi.html"
+    },
+    {
+      "source": "/demo-3/virtual-office/business-address",
+      "destination": "/demo-pages/demo-3--virtual-office--business-address.html"
+    },
+    {
+      "source": "/demo-3/hot-desks",
+      "destination": "/demo-pages/demo-3--hot-desks.html"
+    },
+    {
+      "source": "/demo-3/managed-office",
+      "destination": "/demo-pages/demo-3--managed-office.html"
+    },
+    {
+      "source": "/demo-3/about",
+      "destination": "/demo-pages/demo-3--about.html"
+    },
+    {
+      "source": "/demo-3/testimonials",
+      "destination": "/demo-pages/demo-3--testimonials.html"
+    },
+    {
+      "source": "/demo-4",
+      "destination": "/demo-pages/demo-4.html"
+    },
+    {
+      "source": "/demo-4/virtual-office/company-registration",
+      "destination": "/demo-pages/demo-4--virtual-office--company-registration.html"
+    },
+    {
+      "source": "/demo-4/locations/nh-8",
+      "destination": "/demo-pages/demo-4--locations--nh-8.html"
+    },
+    {
+      "source": "/demo-4/locations/ghitorni",
+      "destination": "/demo-pages/demo-4--locations--ghitorni.html"
+    },
+    {
+      "source": "/demo-4/dedicated-seats",
+      "destination": "/demo-pages/demo-4--dedicated-seats.html"
+    },
+    {
+      "source": "/demo-4/virtual-office",
+      "destination": "/demo-pages/demo-4--virtual-office.html"
+    },
+    {
+      "source": "/demo-4/virtual-office/gst-registration",
+      "destination": "/demo-pages/demo-4--virtual-office--gst-registration.html"
+    },
+    {
+      "source": "/demo-4/contact",
+      "destination": "/demo-pages/demo-4--contact.html"
+    },
+    {
+      "source": "/demo-4/workspaces",
+      "destination": "/demo-pages/demo-4--workspaces.html"
+    },
+    {
+      "source": "/demo-4/locations",
+      "destination": "/demo-pages/demo-4--locations.html"
+    },
+    {
+      "source": "/demo-4/meeting-rooms",
+      "destination": "/demo-pages/demo-4--meeting-rooms.html"
+    },
+    {
+      "source": "/demo-4/day-pass",
+      "destination": "/demo-pages/demo-4--day-pass.html"
+    },
+    {
+      "source": "/demo-4/gallery",
+      "destination": "/demo-pages/demo-4--gallery.html"
+    },
+    {
+      "source": "/demo-4/privacy-policy",
+      "destination": "/demo-pages/demo-4--privacy-policy.html"
+    },
+    {
+      "source": "/demo-4/terms",
+      "destination": "/demo-pages/demo-4--terms.html"
+    },
+    {
+      "source": "/demo-4/refund-policy",
+      "destination": "/demo-pages/demo-4--refund-policy.html"
+    },
+    {
+      "source": "/demo-4/private-cabins",
+      "destination": "/demo-pages/demo-4--private-cabins.html"
+    },
+    {
+      "source": "/demo-4/virtual-office/gurgaon",
+      "destination": "/demo-pages/demo-4--virtual-office--gurgaon.html"
+    },
+    {
+      "source": "/demo-4/virtual-office/delhi",
+      "destination": "/demo-pages/demo-4--virtual-office--delhi.html"
+    },
+    {
+      "source": "/demo-4/virtual-office/business-address",
+      "destination": "/demo-pages/demo-4--virtual-office--business-address.html"
+    },
+    {
+      "source": "/demo-4/hot-desks",
+      "destination": "/demo-pages/demo-4--hot-desks.html"
+    },
+    {
+      "source": "/demo-4/managed-office",
+      "destination": "/demo-pages/demo-4--managed-office.html"
+    },
+    {
+      "source": "/demo-4/about",
+      "destination": "/demo-pages/demo-4--about.html"
+    },
+    {
+      "source": "/demo-4/testimonials",
+      "destination": "/demo-pages/demo-4--testimonials.html"
+    },
+    {
+      "source": "/demo-5",
+      "destination": "/demo-pages/demo-5.html"
+    },
+    {
+      "source": "/demo-5/virtual-office/company-registration",
+      "destination": "/demo-pages/demo-5--virtual-office--company-registration.html"
+    },
+    {
+      "source": "/demo-5/locations/nh-8",
+      "destination": "/demo-pages/demo-5--locations--nh-8.html"
+    },
+    {
+      "source": "/demo-5/locations/ghitorni",
+      "destination": "/demo-pages/demo-5--locations--ghitorni.html"
+    },
+    {
+      "source": "/demo-5/dedicated-seats",
+      "destination": "/demo-pages/demo-5--dedicated-seats.html"
+    },
+    {
+      "source": "/demo-5/virtual-office",
+      "destination": "/demo-pages/demo-5--virtual-office.html"
+    },
+    {
+      "source": "/demo-5/virtual-office/gst-registration",
+      "destination": "/demo-pages/demo-5--virtual-office--gst-registration.html"
+    },
+    {
+      "source": "/demo-5/contact",
+      "destination": "/demo-pages/demo-5--contact.html"
+    },
+    {
+      "source": "/demo-5/workspaces",
+      "destination": "/demo-pages/demo-5--workspaces.html"
+    },
+    {
+      "source": "/demo-5/locations",
+      "destination": "/demo-pages/demo-5--locations.html"
+    },
+    {
+      "source": "/demo-5/meeting-rooms",
+      "destination": "/demo-pages/demo-5--meeting-rooms.html"
+    },
+    {
+      "source": "/demo-5/day-pass",
+      "destination": "/demo-pages/demo-5--day-pass.html"
+    },
+    {
+      "source": "/demo-5/gallery",
+      "destination": "/demo-pages/demo-5--gallery.html"
+    },
+    {
+      "source": "/demo-5/privacy-policy",
+      "destination": "/demo-pages/demo-5--privacy-policy.html"
+    },
+    {
+      "source": "/demo-5/terms",
+      "destination": "/demo-pages/demo-5--terms.html"
+    },
+    {
+      "source": "/demo-5/refund-policy",
+      "destination": "/demo-pages/demo-5--refund-policy.html"
+    },
+    {
+      "source": "/demo-5/private-cabins",
+      "destination": "/demo-pages/demo-5--private-cabins.html"
+    },
+    {
+      "source": "/demo-5/virtual-office/gurgaon",
+      "destination": "/demo-pages/demo-5--virtual-office--gurgaon.html"
+    },
+    {
+      "source": "/demo-5/virtual-office/delhi",
+      "destination": "/demo-pages/demo-5--virtual-office--delhi.html"
+    },
+    {
+      "source": "/demo-5/virtual-office/business-address",
+      "destination": "/demo-pages/demo-5--virtual-office--business-address.html"
+    },
+    {
+      "source": "/demo-5/hot-desks",
+      "destination": "/demo-pages/demo-5--hot-desks.html"
+    },
+    {
+      "source": "/demo-5/managed-office",
+      "destination": "/demo-pages/demo-5--managed-office.html"
+    },
+    {
+      "source": "/demo-5/about",
+      "destination": "/demo-pages/demo-5--about.html"
+    },
+    {
+      "source": "/demo-5/testimonials",
+      "destination": "/demo-pages/demo-5--testimonials.html"
+    },
+    {
+      "source": "/demo-6",
+      "destination": "/demo-pages/demo-6.html"
+    },
+    {
+      "source": "/demo-6/virtual-office/company-registration",
+      "destination": "/demo-pages/demo-6--virtual-office--company-registration.html"
+    },
+    {
+      "source": "/demo-6/locations/nh-8",
+      "destination": "/demo-pages/demo-6--locations--nh-8.html"
+    },
+    {
+      "source": "/demo-6/locations/ghitorni",
+      "destination": "/demo-pages/demo-6--locations--ghitorni.html"
+    },
+    {
+      "source": "/demo-6/dedicated-seats",
+      "destination": "/demo-pages/demo-6--dedicated-seats.html"
+    },
+    {
+      "source": "/demo-6/virtual-office",
+      "destination": "/demo-pages/demo-6--virtual-office.html"
+    },
+    {
+      "source": "/demo-6/virtual-office/gst-registration",
+      "destination": "/demo-pages/demo-6--virtual-office--gst-registration.html"
+    },
+    {
+      "source": "/demo-6/contact",
+      "destination": "/demo-pages/demo-6--contact.html"
+    },
+    {
+      "source": "/demo-6/workspaces",
+      "destination": "/demo-pages/demo-6--workspaces.html"
+    },
+    {
+      "source": "/demo-6/locations",
+      "destination": "/demo-pages/demo-6--locations.html"
+    },
+    {
+      "source": "/demo-6/meeting-rooms",
+      "destination": "/demo-pages/demo-6--meeting-rooms.html"
+    },
+    {
+      "source": "/demo-6/day-pass",
+      "destination": "/demo-pages/demo-6--day-pass.html"
+    },
+    {
+      "source": "/demo-6/gallery",
+      "destination": "/demo-pages/demo-6--gallery.html"
+    },
+    {
+      "source": "/demo-6/privacy-policy",
+      "destination": "/demo-pages/demo-6--privacy-policy.html"
+    },
+    {
+      "source": "/demo-6/terms",
+      "destination": "/demo-pages/demo-6--terms.html"
+    },
+    {
+      "source": "/demo-6/refund-policy",
+      "destination": "/demo-pages/demo-6--refund-policy.html"
+    },
+    {
+      "source": "/demo-6/private-cabins",
+      "destination": "/demo-pages/demo-6--private-cabins.html"
+    },
+    {
+      "source": "/demo-6/virtual-office/gurgaon",
+      "destination": "/demo-pages/demo-6--virtual-office--gurgaon.html"
+    },
+    {
+      "source": "/demo-6/virtual-office/delhi",
+      "destination": "/demo-pages/demo-6--virtual-office--delhi.html"
+    },
+    {
+      "source": "/demo-6/virtual-office/business-address",
+      "destination": "/demo-pages/demo-6--virtual-office--business-address.html"
+    },
+    {
+      "source": "/demo-6/hot-desks",
+      "destination": "/demo-pages/demo-6--hot-desks.html"
+    },
+    {
+      "source": "/demo-6/managed-office",
+      "destination": "/demo-pages/demo-6--managed-office.html"
+    },
+    {
+      "source": "/demo-6/about",
+      "destination": "/demo-pages/demo-6--about.html"
+    },
+    {
+      "source": "/demo-6/testimonials",
+      "destination": "/demo-pages/demo-6--testimonials.html"
+    },
+    {
+      "source": "/virtual-office/company-registration",
+      "destination": "/site-pages/virtual-office--company-registration.html"
+    },
+    {
+      "source": "/locations/nh-8",
+      "destination": "/site-pages/locations--nh-8.html"
+    },
+    {
+      "source": "/locations/ghitorni",
+      "destination": "/site-pages/locations--ghitorni.html"
+    },
+    {
+      "source": "/dedicated-seats",
+      "destination": "/site-pages/dedicated-seats.html"
+    },
+    {
+      "source": "/virtual-office",
+      "destination": "/site-pages/virtual-office.html"
+    },
+    {
+      "source": "/virtual-office/gst-registration",
+      "destination": "/site-pages/virtual-office--gst-registration.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/site-pages/contact.html"
+    },
+    {
+      "source": "/workspaces",
+      "destination": "/site-pages/workspaces.html"
+    },
+    {
+      "source": "/locations",
+      "destination": "/site-pages/locations.html"
+    },
+    {
+      "source": "/meeting-rooms",
+      "destination": "/site-pages/meeting-rooms.html"
+    },
+    {
+      "source": "/day-pass",
+      "destination": "/site-pages/day-pass.html"
+    },
+    {
+      "source": "/gallery",
+      "destination": "/site-pages/gallery.html"
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/site-pages/privacy-policy.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/site-pages/terms.html"
+    },
+    {
+      "source": "/refund-policy",
+      "destination": "/site-pages/refund-policy.html"
+    },
+    {
+      "source": "/private-cabins",
+      "destination": "/site-pages/private-cabins.html"
+    },
+    {
+      "source": "/virtual-office/gurgaon",
+      "destination": "/site-pages/virtual-office--gurgaon.html"
+    },
+    {
+      "source": "/virtual-office/delhi",
+      "destination": "/site-pages/virtual-office--delhi.html"
+    },
+    {
+      "source": "/virtual-office/business-address",
+      "destination": "/site-pages/virtual-office--business-address.html"
+    },
+    {
+      "source": "/hot-desks",
+      "destination": "/site-pages/hot-desks.html"
+    },
+    {
+      "source": "/managed-office",
+      "destination": "/site-pages/managed-office.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/site-pages/about.html"
+    },
+    {
+      "source": "/testimonials",
+      "destination": "/site-pages/testimonials.html"
+    },
+    {
+      "source": "/landing",
+      "destination": "/site-pages/virtual-office.html"
+    },
+    {
+      "source": "/hot-desk",
+      "destination": "/site-pages/workspaces.html"
+    },
+    {
+      "source": "/dedicated-desk",
+      "destination": "/site-pages/dedicated-seats.html"
+    },
+    {
+      "source": "/locations/cyber-city-gurugram",
+      "destination": "/site-pages/locations--nh-8.html"
+    },
+    {
+      "source": "/locations/ghitorni-delhi",
+      "destination": "/site-pages/locations--ghitorni.html"
+    },
+    {
+      "source": "/virtual-office/checkout",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/book",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/user-login",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/login",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/dashboard",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/admin",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/checkout",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/checkout-vo",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/proposal",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/success",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/case-studies",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/post",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/dashboard/:path*",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/success/:path*",
+      "destination": "/portal.html"
+    }
+  ]
+}

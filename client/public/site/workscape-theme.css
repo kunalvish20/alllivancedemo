@@ -1,0 +1,122 @@
+/* Livance / Workscape-inspired design system. Loaded after all original CSS.
+   Original markup, route behavior, forms and approval gates remain authoritative. */
+:root,:root:not([data-theme="light"]){
+  --bg:#fbfaf7;--alt:#f1ede5;--surface:#fffefa;--surface-2:#e9e2d7;--line:#ded8ce;--line-2:#c9c0b3;
+  --ink:#23221f;--muted:#59564f;--soft:#746d64;--orange:#78503a;--orange-ink:#69422e;--orange-tint:#eee3d7;
+  --navy:#25241f;--inv-bg:#25241f;--inv-fg:#fffefa;--header-bg:#fbfaf7;--footer-bg:#25241f;--field-bg:#fffefa;
+  --alt-end:#f1ede5;--pill-bg:#eee3d7;--pill-fg:#69422e;--eyebrow:#69422e;--accent-2:#69422e;
+  --f-display:Montserrat,"Figtree","Segoe UI",sans-serif;--f-body:Raleway,"Figtree","Segoe UI",sans-serif;
+  --r:18px;--site-radius:22px;--site-radius-sm:14px;--site-container:1440px;--shadow:0 12px 35px #28241b0c;--site-shadow:0 12px 35px #28241b12;
+  --ph-a:#ece7de;--ph-b:#d7cbbb;--ph-c:#eee5d7;--ph-d:#d8c5af;--ph-line:#23221f0a;color-scheme:light;
+}
+body{font-family:var(--f-body);color:var(--ink);background:var(--bg);letter-spacing:0;line-height:1.6}
+h1,h2,h3,h4{font-family:var(--f-display);font-weight:600;letter-spacing:-.045em;line-height:1.12}
+.wrap{max-width:var(--site-container);padding-inline:clamp(20px,4vw,64px)}
+.eyebrow{color:var(--orange-ink);font-weight:700;letter-spacing:.15em;font-size:.72rem}
+.topline{background:var(--bg);color:var(--muted);border-bottom:1px solid var(--line);font-size:.75rem}
+.topline a{color:var(--ink)}.topline .wrap{min-height:34px}
+.site-header{background:var(--bg);border:0;box-shadow:none;backdrop-filter:none}
+.site-header>.wrap{height:80px;gap:20px}
+.site-header .logo{display:flex;align-items:center;gap:12px;white-space:nowrap;text-decoration:none}
+.site-header .logo b{font-size:clamp(1.8rem,2.5vw,2.35rem);font-weight:800;letter-spacing:-.08em}
+.site-header .logo span{border-left:1px solid var(--line-2);padding-left:12px;letter-spacing:.15em;color:var(--muted)}
+.nav{gap:8px}.nav .menu-title,.nav>a{font-size:.87rem;font-weight:650}.nav .menu .panel{border-radius:16px;background:var(--surface);box-shadow:var(--site-shadow)}
+.nav .menu .panel a:hover{background:var(--alt);color:var(--orange-ink)}
+.hdr-actions{gap:12px}.member-link{font-size:.83rem}.burger{border:0;background:var(--alt);border-radius:10px}
+.mnav{background:var(--surface);border-color:var(--line)}
+.btn,.hdr-actions .btn{min-height:48px;border-radius:9px;box-shadow:none;font-weight:650;letter-spacing:0;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.btn-primary{background:var(--ink);border-color:var(--ink);color:#fffefa;box-shadow:none}
+.btn-primary:hover:not([disabled]){background:var(--orange);border-color:var(--orange);box-shadow:none;color:white}
+.btn-ghost{border-color:var(--line-2);background:transparent;color:var(--ink)}.btn-ghost:hover{background:var(--alt);border-color:var(--ink)}
+.btn-sm{min-height:36px}.btn:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
+/* Image-led homepage with an asymmetric information card, based on reference hero. */
+.home-hero{height:auto;min-height:0;padding:8px 0 64px;background:var(--bg)}
+.home-hero>.wrap{display:block}
+.home-hero-media{min-height:clamp(540px,75svh,770px);display:flex;align-items:flex-end;overflow:hidden;border-radius:22px;background:var(--ink)}
+.home-hero-media>img{object-position:center;filter:saturate(.82) contrast(1.02)}
+.home-hero-media:after{background:linear-gradient(90deg,#1917139c 0%,#19171345 65%,#19171315),linear-gradient(0deg,#191713b5,transparent 70%)}
+.home-hero-copy{max-width:none;width:100%;padding:clamp(28px,5vw,74px) clamp(26px,4.5vw,66px) 98px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.75fr);align-items:end;gap:clamp(26px,5vw,86px)}
+.wc-hero-title{display:grid;gap:26px;align-content:end;min-width:0}
+.home-hero-copy h1{font-size:clamp(2.7rem,5.5vw,6rem);letter-spacing:-.065em;line-height:1.02;max-width:14ch;font-weight:600;margin:0;text-wrap:balance}
+.home-hero-copy .wc-hero-title .btn{background:#fffefa;color:#23221f;border-color:#fffefa;padding-inline:25px;min-width:150px}
+.home-hero-copy .wc-hero-title .btn:hover{background:var(--orange);color:#fff;border-color:var(--orange)}
+.wc-hero-note{display:grid;gap:16px;background:var(--alt);border-radius:18px 18px 4px 18px;padding:clamp(20px,2.8vw,36px);color:var(--ink);position:relative}
+.wc-hero-note:before{content:"";width:28px;height:3px;background:var(--orange);display:block}
+.home-hero-copy .wc-hero-note p{color:var(--ink);font-size:clamp(.88rem,1vw,1rem);line-height:1.55;margin:0}
+.home-hero-copy .wc-hero-note p:first-of-type{font-weight:650;font-size:clamp(1rem,1.35vw,1.2rem)}
+.booking-finder{margin:-45px clamp(14px,3vw,40px) 0;border-radius:18px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--site-shadow)}
+.booking-tabs{padding-inline:18px;border-color:var(--line);border-radius:18px 18px 0 0}.booking-tabs button{min-height:60px;font-weight:600}.booking-tabs button[aria-selected=true]{color:var(--orange-ink);border-color:var(--orange)}.booking-tabs button:hover{background:var(--alt)}
+.booking-fields input,.booking-fields select,.booking-date-trigger{border-radius:9px;background-color:var(--surface);border-color:var(--line-2);box-shadow:none}
+.booking-calendar,.calendar-nav,.calendar-days button:hover:not(:disabled),.calendar-footer button:hover{background:var(--alt);border-color:var(--line)}
+.calendar-days button.is-selected,.calendar-days button.is-selected:hover{background:var(--ink);color:white}
+/* Interior pages, large editorial headings and understated cards. */
+.site-hero,main[data-page="/locations/nh-8"]>.site-hero{background:var(--alt);border:0;padding:clamp(40px,6vw,94px) 0}
+.site-hero .wrap{max-width:var(--site-container)}
+.hero-grid h1,main[data-page="/locations/nh-8"] .hero-grid h1{font-size:clamp(2.6rem,4.8vw,5.1rem);font-weight:600;letter-spacing:-.055em;line-height:1.04;max-width:17ch}
+.hero-grid .copy p:not(.eyebrow){color:var(--muted);line-height:1.65}
+.hero-grid .site-photo,main[data-page="/locations/nh-8"] .hero-grid .site-photo{border:0;border-radius:20px;box-shadow:none}
+.site-photo img,.gallery-card img,.wc-card-photo img{transition:transform .65s cubic-bezier(.2,.75,.25,1);filter:saturate(.88)}
+.site-photo:hover img,.gallery-card:hover img,.wc-card-photo:hover img{transform:scale(1.035)}
+.crumbs{font-size:.78rem;color:var(--muted)}
+.content-section,.home-section{padding:clamp(52px,7vw,110px) 0;border-bottom:1px solid var(--line);background:var(--bg)}
+.content-section.alt,.home-section.alt{background:var(--alt)}
+.section-title h2,.home-section .section-title h2{font-size:clamp(2.1rem,3.9vw,4rem);line-height:1.09;letter-spacing:-.055em;font-weight:600}
+.section-copy,.home-section .section-copy{color:var(--muted);line-height:1.7;font-size:1rem}
+.section-copy a:not(.btn){text-underline-offset:4px}.section-copy .link:hover{color:var(--orange-ink)}
+.home-section .choice-cards{gap:20px}.home-section .choice-cards>p{min-height:310px;padding:clamp(26px,3.5vw,48px);border-radius:18px;background:var(--surface);border:1px solid var(--line);box-shadow:none}
+.home-section .choice-cards>p:first-child{background:var(--ink);border-color:var(--ink);color:#e9e2d8}.home-section .choice-cards>p:first-child strong{color:white}.home-section .choice-cards>p:first-child .btn-primary{background:var(--surface);color:var(--ink);border-color:var(--surface)}.home-section .choice-cards>p:first-child .btn-primary:hover{background:var(--orange);border-color:var(--orange);color:white}
+.home-section .choice-cards strong{font-weight:600;letter-spacing:-.04em}
+.home-section[data-section="Virtual office plans"]{background:var(--alt)}
+.home-section[data-section="Virtual office plans"] .section-title,.home-section[data-section="Workspace options"] .section-title{max-width:none;text-align:left;margin-bottom:36px}
+.home-section[data-section="Virtual office plans"] ul{gap:18px;border:0;background:transparent;border-radius:0;overflow:visible}
+.home-section[data-section="Virtual office plans"] li{border:1px solid var(--line);border-radius:18px;background:var(--surface);padding:28px;gap:24px;min-height:285px;position:relative}
+.home-section[data-section="Virtual office plans"] li:last-child{border:1px solid var(--line)}
+.home-section[data-section="Virtual office plans"] li:nth-child(2){background:#e6d9c7;border-color:#e6d9c7}
+.home-section .plan-name{min-height:0;align-self:start;background:var(--ink);color:#fff;padding:10px 14px;border-radius:8px;font-size:1rem}
+.home-section .plan-name a{color:inherit!important;text-decoration-color:#fff8!important}.home-section .plan-price{margin-top:auto;font-weight:600;order:3;border-top:1px solid var(--line-2);padding-top:20px;font-size:clamp(2.3rem,3.5vw,3.6rem)}
+.home-section .plan-period{margin:0 0 10px;color:var(--orange-ink)}
+.home-section[data-section="Workspace options"]{background:var(--bg)}
+.home-section[data-section="Workspace options"] ul{gap:16px;border:0;align-items:stretch}
+.home-section[data-section="Workspace options"] li,.home-section[data-section="Workspace options"] li:nth-child(n){border:1px solid var(--line);border-radius:18px;padding:24px;min-height:240px;background:var(--surface);gap:16px;overflow:hidden;transition:background .25s,color .25s,border-color .25s}
+.home-section[data-section="Workspace options"] li:hover{background:var(--alt);border-color:var(--line-2);transform:none}
+.home-section .workspace-index{color:var(--orange-ink);font-size:.82rem}
+.home-section .workspace-name{font-weight:650;color:var(--ink);font-size:1.25rem;line-height:1.25;letter-spacing:-.025em}
+.wc-card-photo{display:block;margin:0;overflow:hidden;border-radius:12px;aspect-ratio:4/3;background:var(--alt);position:relative;isolation:isolate}
+.wc-card-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.home-section[data-section="Workspace options"] .wc-card-photo{margin:-12px -12px 0;order:-1}
+.centre-card{min-height:300px;border-radius:18px;background:var(--surface);padding:clamp(24px,3vw,36px)}
+.centre-card .wc-card-photo{aspect-ratio:16/9;margin:-12px -12px 0}.centre-card h3{font-weight:600;letter-spacing:-.035em}
+.process-card{border-radius:18px;background:var(--alt)}.process-index{border-radius:8px;background:var(--orange)}
+.home-section[data-section="What customers tell us"]{background:var(--ink);color:#fff;padding-block:clamp(52px,7vw,100px)}
+.home-section[data-section="What customers tell us"] .section-copy{font-size:clamp(1.3rem,2.1vw,2.2rem);line-height:1.45;color:#fffefa}
+.home-section[data-section="What customers tell us"] .eyebrow{color:#d8c8b8}
+.content-section.final-cta,.home-section.final-cta{background:var(--alt);color:var(--ink)}
+.final-cta h2,.final-cta .section-copy,.final-cta a:not(.btn){color:var(--ink)}
+.enquiry-form,.home-section[aria-labelledby="inline-enquiry-title"] .enquiry-form{background:var(--alt);border-color:var(--line);border-radius:18px;box-shadow:none}
+input:not([type=checkbox]):not([type=radio]):not([type=hidden]),textarea,select:not([multiple]):not([size]){border-color:var(--line-2);border-radius:9px;background-color:var(--surface);color:var(--ink);box-shadow:none}
+select:not([multiple]):not([size]){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'%3E%3Crect width='24' height='24' rx='5' fill='%23eee3d7'/%3E%3Cpath d='m7 10 5 5 5-5' stroke='%2369422e' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+input:focus,textarea:focus,select:focus{border-color:var(--orange);outline-color:var(--orange)}
+.content-section .section-copy th{background:var(--ink);color:white}.content-section .table-wrap{box-shadow:none}
+.explore-photos{background:var(--alt)}.gallery-card{border-radius:18px;box-shadow:none;background:var(--surface);border-color:var(--line)}
+.site-footer{background:var(--ink);color:#e2d9cb;border:0;border-radius:22px 22px 0 0;margin:0 clamp(0px,1.4vw,24px)}
+.site-footer .wrap{padding-block:clamp(40px,6vw,88px) 28px;gap:50px}.site-footer .logo b{font-size:clamp(2.4rem,4vw,4rem);letter-spacing:-.065em;color:white}.site-footer .logo i{color:#c8ab91}.site-footer a{color:#e2d9cb}.site-footer a:hover{color:white}.site-footer h6{color:#fffefa}.site-footer .fbase{border-color:#ffffff24;color:#d6cec1}
+/* Shared member / checkout / admin frame. Preserve existing component geometry. */
+.card,.modal-box,.auth-panel,.workspace-load-card{border-radius:18px;box-shadow:none;border-color:var(--line);background:var(--surface)}
+.auth-screen,.workspace-load{background:var(--alt)}.auth-aside{background-image:linear-gradient(180deg,#24211b20 8%,#24211be6 100%),url('/site/gh-workspace.webp');border-radius:20px}.auth-panel{border-radius:20px}
+.adm{background:var(--alt)}.adm-side{background:var(--ink);border-color:var(--ink);color:#fffefa}.adm-who{border-color:#ffffff26}.adm-who span,.adm-group{color:#d3c6b6}.adm-side nav a{color:#e7e0d6;border-radius:8px}.adm-side nav a:hover{background:#ffffff12;color:#fff}.adm-side nav a.on{background:#e8dccb;color:#29251e}.adm-side .adm-out a{color:#fffefa}
+.dash-nav a.on,.dash-nav a:hover{background:var(--surface-2);color:var(--ink)}
+/* Small progressive enhancements. No element remains hidden when JS is disabled. */
+.wc-enter{animation:wc-enter .75s cubic-bezier(.2,.7,.2,1) both}.wc-hero-note.wc-enter{animation-delay:.12s}
+@keyframes wc-enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(min-width:981px){.site-header .nav{display:flex}.site-header .nav .menu-title{white-space:nowrap}}
+@media(max-width:1100px){.home-hero-copy{grid-template-columns:minmax(0,1.35fr) minmax(230px,.9fr);gap:24px}.home-hero-copy h1{font-size:clamp(2.7rem,5.1vw,4.8rem)}.home-section[data-section="Workspace options"] ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:980px){.site-header>.wrap{height:70px}.home-hero-media{min-height:600px}.home-hero-copy{padding-bottom:82px}.with-photo .hero-grid{grid-template-columns:1fr}.section-inner{grid-template-columns:1fr}.content-section .section-title{margin-bottom:8px}}
+@media(max-width:760px){.home-hero{padding-bottom:36px}.home-hero-media{min-height:0}.home-hero-copy{grid-template-columns:1fr;padding:60px 26px 80px;gap:24px}.home-hero-copy h1{font-size:clamp(2.8rem,8vw,4.2rem);max-width:14ch}.wc-hero-title{gap:18px}.wc-hero-note{max-width:none}.home-hero-media:after{background:linear-gradient(180deg,#1917138c,#1917136e 45%,#191713c5)}.home-section[data-section="Virtual office plans"] ul{grid-template-columns:1fr}.home-section[data-section="Virtual office plans"] li{min-height:0}.home-section[data-section="Workspace options"] li:nth-child(n){min-height:0}.site-footer{margin:0}}
+@media(max-width:480px){.wrap{padding-inline:18px}.topline .wrap{font-size:.67rem;gap:4px 8px}.site-header>.wrap{height:64px}.site-header .logo b{font-size:1.85rem}.hdr-actions .btn{min-height:40px;padding:8px 13px}.home-hero .wrap{padding-inline:10px}.home-hero-media{border-radius:16px}.home-hero-copy{padding:46px 20px 66px}.home-hero-copy h1{font-size:clamp(2.35rem,10vw,3.2rem)}.wc-hero-note{padding:18px;gap:10px}.booking-finder{margin:-34px 8px 0}.booking-tabs{padding-inline:6px}.booking-tabs button{min-height:48px}.home-section[data-section="Workspace options"] ul{grid-template-columns:1fr}.section-title h2,.home-section .section-title h2{font-size:2.3rem}.content-section .section-copy th{color:var(--ink);background:var(--alt)}.site-footer .wrap{padding-inline:24px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.wc-enter{animation:none}}
+/* Keep the member entry reachable when desktop navigation is too wide. */
+@media (max-width:1100px){.site-header .nav{display:none}.site-header .burger{display:grid}.site-header .member-link{display:none}}
+@media (max-width:640px){.topline .hours-line{display:none}.site-header>.wrap{height:64px}}
+main[data-page="/locations/nh-8"] .copy>ul li{background:var(--surface);border-color:var(--line);box-shadow:none}
+main[data-page="/locations/nh-8"] .copy>ul strong{color:var(--orange-ink)}
+@media(min-width:1101px){.site-header .member-link{display:inline-flex}}

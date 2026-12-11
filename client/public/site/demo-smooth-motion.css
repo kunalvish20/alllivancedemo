@@ -1,0 +1,16 @@
+/* Demo 2 and 3 share one restrained motion system. Content stays visible without JS. */
+html[data-demo="2"],html[data-demo="3"]{scroll-behavior:smooth;scroll-padding-top:100px}
+html[data-demo="2"] .wc-enter,html[data-demo="3"] .wc-enter,
+html[data-demo="3"] .home-hero-media>img{animation:none!important}
+
+/* Same-origin navigation is progressively enhanced where cross-document view transitions exist. */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:220ms ease-in both demo-page-out}
+::view-transition-new(root){animation:320ms cubic-bezier(.22,1,.36,1) both demo-page-in}
+@keyframes demo-page-out{to{opacity:.82}}
+@keyframes demo-page-in{from{opacity:.82}}
+
+@media(prefers-reduced-motion:reduce){
+  html[data-demo="2"],html[data-demo="3"]{scroll-behavior:auto}
+  ::view-transition-old(root),::view-transition-new(root){animation-duration:.01ms!important}
+}
